@@ -53,6 +53,9 @@
     {"id":{"name":"obj_pular","path":"objects/obj_pular/obj_pular.yy",},},
     {"id":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},},
     {"id":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},},
+    {"id":{"name":"scr_global","path":"scripts/scr_global/scr_global.yy",},},
+    {"id":{"name":"snd_coletavel","path":"sounds/snd_coletavel/snd_coletavel.yy",},},
+    {"id":{"name":"snd_game","path":"sounds/snd_game/snd_game.yy",},},
     {"id":{"name":"spr_background","path":"sprites/spr_background/spr_background.yy",},},
     {"id":{"name":"spr_c_batata","path":"sprites/spr_c_batata/spr_c_batata.yy",},},
     {"id":{"name":"spr_c_chocolate","path":"sprites/spr_c_chocolate/spr_c_chocolate.yy",},},
@@ -66,8 +69,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},},
     {"roomId":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},},
+    {"roomId":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
